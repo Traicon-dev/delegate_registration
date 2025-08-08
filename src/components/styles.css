@@ -1,0 +1,872 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Figtree:ital,wght@0,300..900;1,300..900&family=Kalam:wght@300;400;700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+IN:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Tangerine:wght@400;700&display=swap');
+@import 'react-phone-input-2/lib/style.css';
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #000000;
+}
+
+.loader{
+    width: 100%;
+    height: 100vh;
+    background-color: #030712b4;
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 2; 
+}
+.warning-bg{
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10;
+    background-color: rgba(35, 35, 35, 0.81);
+}
+.warning{
+    background-color: white;
+    padding:40px;
+    border-radius: 3px;
+    max-width: 60%;
+    position: relative;
+}
+.war-button{
+    font-size: 15px;
+    font-weight: 600;
+    font-family: "figtree";
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid black;
+    background-color: black;
+    color: white;
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+.war-button:hover{
+    background: #272727;
+}
+.warning p{
+    margin: 0;
+    font-family: 'figtree';
+}
+.loader-wheel{
+    width: 150px;
+}
+.loader-text{
+    color: white;
+    font-weight: 500;
+    animation: loader 1.3s linear infinite;
+    text-align: center;
+    max-width: 80%;
+}
+@keyframes loader {
+    0%,100%{
+        opacity: 100%;
+    }
+    50%{
+        opacity: 40%;
+    }
+}
+.result-container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    z-index: 3;
+    background-color: rgba(0, 0, 0, 0.311);
+    backdrop-filter: blur(5px);
+}
+.result{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: auto;
+    max-width: 70%;
+    padding: 40px;
+    height: auto;
+    background-color: white;
+}
+.result p{
+font-family: "figtree";
+font-weight: 500;
+text-align: center;
+}
+.result .thank-you{
+    font-size: 50px;
+    margin: 0;
+    color: #ee5b4b;
+    font-family: "figtree";
+    font-weight: 700;
+}
+.close-btn{
+    position: absolute;
+    right: 20px;
+    top: 20px;
+}
+.close-btn:hover{
+  color: #aa3678;
+  cursor: pointer;
+}
+.container{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: auto;
+    padding-bottom: 100px;
+}
+
+.hero-section{
+    width: 100%;
+    height: 450px;
+    background-image: url("../statics/images/bg.jpg");
+    background-size: cover;
+}
+
+.hero-section-overlay{
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(#3232326e,#171717a0,#000000);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.eventLogo{
+    width: 500px;
+}
+.date-place{
+    color: white;
+    font-family: "figtree";
+    font-weight: 400;
+    font-size: 20px;
+}
+.traicon_logo{
+    width: 100px;
+    position: absolute;
+    top: 30px;
+    left: 30px;
+}
+
+.form{
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+form{
+    width: 80%;
+    height: auto;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 40px;
+    padding-bottom: 40px;
+}
+.form-h{
+    font-family: "figtree";
+    font-size: 25px;
+    margin-top: 40px;
+    border-bottom: 2px solid #ee5b4b;
+    padding-bottom: 10px;
+}
+.form_cont{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.attendee-box{
+    width: 90%;
+    padding: 40px;
+    background-color: rgb(245, 245, 245);
+    margin-top: 25px;
+    border-radius: 20px 20px 0 0;
+}
+
+.detail{
+    font-family: "figtree";
+    text-transform: uppercase;
+    font-size: 20px;
+}
+.attendee{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 40px;
+}
+.attendee .input-box{
+    width: 49%;
+display: flex;
+flex-direction: column;
+gap: 5px;
+position: relative;
+}
+
+
+
+.attendee .input-box label{
+    font-family: "figtree";
+    color: rgb(68, 68, 68);
+}
+
+.attendee .input-box input{
+    height: 20px;
+    padding: 10px;
+    border: none;
+    border: 2px solid rgb(218, 218, 218);
+    border-radius: 10px;
+    background-color: rgb(251, 251, 251);
+}
+.attendee .input-box input:focus{
+    outline-color: #ee5b4b;
+}
+.attendee .input-box .custom-phone-container input{
+padding: 20px;
+width: 100%;
+padding-left: 45px;
+}
+.attendee .a-mobile input{
+    padding: 20px;
+    width: 247%;
+}
+.attendee .input-box:nth-child(9){
+    margin-top: 23px;
+}
+.attendee .input-box select{
+    height: 42px;
+    padding: 10px;
+    border: none;
+    border: 2px solid rgb(218, 218, 218);
+    border-radius: 10px;
+    background-color: rgb(251, 251, 251);
+}
+
+/* participant */
+
+.participant{
+    width: 90%;
+    padding: 40px;
+    background-color: rgb(245, 245, 245);
+    margin-top: 25px;
+    position: relative;
+}
+.max-limit{
+    position: absolute;
+    top: 27px;
+    left: 16%;
+    margin: 0;
+    padding: 0;
+    padding: 0 20px;
+    border: 2px solid #ee5b4b;
+    font-family: "figtree";
+    background-color: #5124840b;
+    border-radius: 10px;
+display: block;
+    animation: max 2s linear;
+}
+
+
+.participant-box{
+    margin-top: 30px;
+}
+.part-num{
+    font-weight: 600;
+    font-family: "figtree";
+}
+.part-h{
+    font-family: "figtree";
+    text-transform: uppercase;
+    font-size: 20px;
+}
+.parti-box{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 10px;
+}
+.parti-input-box{
+    width: 23.5%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    position: relative;
+}
+
+.parti-input-box label{
+    font-family: "figtree";
+    color: rgb(68, 68, 68);
+}
+
+.parti-input-box input{
+    height: 20px;
+    padding: 10px;
+    border: none;
+    border: 2px solid rgb(218, 218, 218);
+    border-radius: 10px;
+    background-color: rgb(251, 251, 251);
+}
+
+.parti-input-box .custom-phone-container input{
+padding: 20px;
+width: 100%;
+padding-left: 45px;
+}
+
+.parti-input-box input:focus{
+    outline-color: #ee5b4b;
+}
+
+.parti-input-box select{
+    height: 43px;
+    padding: 10px;
+    margin-top: 18px;
+    border: none;
+    border: 2px solid rgb(218, 218, 218);
+    border-radius: 10px;
+    background-color: rgb(251, 251, 251);
+}
+.parti-input-box select:focus{
+    outline-color: #ee5b4b;
+}
+
+.add-btn, .remove-btn{
+    background:linear-gradient(45deg,#ee5b4b,#a9392d);
+    border: none;
+    padding: 10px 20px;
+   text-transform: uppercase;
+   font-family: "figtree";
+   color: rgb(255, 255, 255);
+   font-weight: 600;
+   box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.329);
+   cursor: pointer;
+}
+.remove-btn{
+    margin-top: 15px;
+}
+
+
+
+/* check-boxes */
+.check-container{
+    width: 90%;
+    padding: 40px;
+    background-color: rgb(245, 245, 245);
+    margin-top: 25px;
+}
+
+.chk{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.check_box{
+    width: 50%;
+    display: flex;
+    gap: 10px;
+    margin: 10px 0px;
+}
+.chk input {
+    width: 15px;
+    height: 15px;
+}
+.chk label {
+    width: 70%;
+}
+
+.budget-container{
+    width: 90%;
+    padding: 40px;
+    background-color: rgb(245, 245, 245);
+    margin-top: 25px;
+
+}
+.lcontainer{
+    border-radius: 0 0 15px 15px;
+}
+.budget{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+}
+.budget label{
+width: 25%;
+}
+.budget input{
+    width: 15px;
+    margin-right: 10px;
+}
+.rad-others{
+    display: none;
+}
+
+.cn-container{
+    width: 90%;
+    padding: 40px;
+    background-color: rgb(245, 245, 245);
+    margin-top: 25px;
+}
+.cn{
+    width: 100%;
+    margin-top: 20px;
+    
+}
+.cn textarea{
+    width: 100%;
+padding: 15px 10px;
+border: 2px solid rgba(0, 0, 0, 0.164);
+border-radius: 10px;
+}
+
+.cn textarea:focus{
+    outline-color:#ee5b4b;
+}
+
+.recform{
+    width: 100%;
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.recform input{
+width: 30%;
+padding: 15px 10px;
+border: 2px solid rgba(0, 0, 0, 0.164);
+border-radius: 10px;
+}
+.recform input:focus{
+ outline-color: #ee5b4b;
+}
+
+
+.chk2{
+    width: 90%;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ra-h{
+    font-family: "figtree";
+    text-transform: uppercase;
+    font-size: 20px;
+}
+.readapp{
+    width: 90%;
+    padding: 40px;
+    background-color: rgb(245, 245, 245);
+    margin-top: 25px;
+}
+.ra-cont{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+.ra-file-input{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.budget-container ul li{
+    font-size: 13px;
+    padding: 5px 0px;
+}
+.chk-ibox input{
+    margin-right: 10px;
+}
+
+.ra-date input{
+    background: none;
+    border: none;
+    border-bottom: 1px solid black;
+    margin-left: 10px;
+    font-family: "figtree";
+    padding-bottom: 7px;
+}
+.ra-file-input input{
+    width: 100%;
+    padding: 15px 10px;
+    border: 2px solid rgba(0, 0, 0, 0.164);
+    border-radius: 10px; 
+}
+
+.sbmt{
+    padding:15px 40px;
+    margin-top: 40px;
+    border-radius: 10px;
+    border: none;
+    background:linear-gradient(45deg,#ee5b4b,#ee5b4b);
+    font-family: "figtree";
+    font-size: 20px;
+    font-weight: 700;
+    color: white;
+}
+.sbmt:hover{
+    cursor: pointer;
+    background: linear-gradient(45deg,#01dbff,#01dbff);
+    color: #ffffff;
+}
+footer{
+    color: white;
+    font-family: "figtree";
+    text-align: center;
+    width: 100%;
+    padding: 10px 0px;
+    background-color: black;
+}
+footer a{
+    color: white;
+    font-weight: 700;
+}
+@media screen and (min-width: 1200px) and (max-width:1500px){
+    form {
+        width: 90%;
+    }
+
+    .attendee .input-box{
+        width: 46%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    }
+    .attendee-box {
+        padding: 10px;
+    }
+    .detail{
+        font-size: 17px;
+        margin-left: 10px;
+    }
+    .attendee .input-box label{
+        font-size: 14px;
+    }
+    .participant {
+        padding: 10px;
+    }
+    .check-container {
+        padding: 10px;
+    }
+    .budget-container {
+        padding: 10px;
+    }
+    .cn-container {
+        padding: 10px;
+    }
+    .cn textarea {
+        width: 97%;
+    }
+    .readapp {
+        width: 90%;
+        padding: 10px;
+    }
+
+}
+
+.attendee .input-box .border-red-500 {
+  border: 2px solid rgb(219, 33, 33);
+}
+.attendee .input-box .border-red-500:focus{
+    outline: rgb(219, 33, 33);
+}
+.alert-box{
+    position: absolute;
+    left: 60px;
+    top: 1px;
+    font-size: 12px;
+    color: rgb(242, 0, 0);
+    font-weight: 500;
+}
+.ar-big{
+    left: 53px;
+}
+.ar-small1{
+    left: 54px;
+}
+.ar-small{
+    left: 50px;
+}
+
+.parti-input-box .border-red-500 {
+  border: 2px solid rgb(219, 33, 33);
+}
+
+.parti-input-box .border-red-500:focus{
+      outline: rgb(219, 33, 33);
+}
+
+@media screen and (max-width: 767px) {
+
+    .eventLogo {
+        width: 300px;
+    }  
+    .date-place {
+        font-size: 16px;
+    }
+
+        .alert-box{
+    position: absolute;
+    left: 60px;
+    top: 1px;
+    font-size: 12px;
+    color: rgb(242, 0, 0);
+    font-weight: 500;
+}
+.ar-big{
+    left: 53px;
+    top: -11px;
+    font-size: 11px;
+}
+
+    form {
+        width: 90%;
+    }
+    .form-h {
+        font-size: 20px;
+    }
+    .attendee-box {
+        padding: 0px;
+        padding-bottom: 30px;
+    }
+    .detail{
+       margin-left: 20px;
+       font-size: 15px;
+    }
+    .attendee .input-box {
+        width: 90%;
+    }
+
+    .participant{
+        padding: 20px 0px;
+    }
+
+    .add-btn{
+        margin-left: 10px;
+    }
+
+    .participant-box{
+        padding: 0px 10px;
+    }
+    .parti-input-box {
+        width: 97.5%;
+    }
+    .check-container {
+        width: 90%;
+        padding: 0px;
+        padding-bottom: 10px;
+    }
+    .f-line1{
+        padding: 10px;
+    }
+    .chk input {
+        width: 11px;
+        margin-left: 10px;
+    }
+    .check_box {
+        width: 100%;
+    }
+    .budget-container {
+        width: 90%;
+        padding: 20px 0;
+    }
+    .budget{
+        flex-wrap: wrap;
+        gap: 10px 0px;
+        margin-left: 3%;
+    }
+    .budget label {
+        width: 84%;
+    }
+    .cn-container {
+        width: 90%;
+        padding: 0px;
+        padding-bottom: 10px;
+    }
+    .cn textarea {
+        width: 90%;
+        padding: 10px 0px;
+        margin-left: 4%;
+    }
+    .recform{
+        margin-left: 10px;
+    }
+    .recform input {
+        width: 85%;
+    }
+    .readapp {
+        width: 90%;
+        padding: 0px;
+        padding-bottom: 20px;
+    }
+    .ra-h {
+        padding: 10px;
+        font-size: 14px;
+    }
+    .ra-cont{
+        flex-direction: column;
+        gap: 30px;
+    }
+    .ra-file-input input {
+        width: 80%
+    }
+    .ra-file-input{
+        margin-left: 10px;
+    }
+    .ra-date{
+        margin-left: 10px;
+    }
+    .note{
+        margin-left: 10px;
+    }
+    .budget-container ul li {
+        font-size: 13px;
+        padding: 10px 0px;
+        padding-right: 30px;
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width:1023px) {
+    .eventLogo {
+        width: 300px;
+    }  
+    .date-place {
+        font-size: 16px;
+    }
+
+    form {
+        width: 90%;
+    }
+    .form-h {
+        font-size: 20px;
+    }
+    .attendee-box {
+        padding: 0px;
+        padding-bottom: 30px;
+    }
+    .detail{
+       margin-left: 20px;
+       font-size: 15px;
+    }
+    .attendee .input-box {
+        width: 45%;
+    }
+    .attendee .input-box:nth-child(9) {
+        margin-top: 59px;
+    }
+    .participant{
+        padding: 20px 0px;
+    }
+
+    .add-btn{
+        margin-left: 10px;
+    }
+
+    .participant-box{
+        padding: 0px 10px;
+    }
+    .parti-input-box {
+        width: 46.5%;
+    }
+    .check-container {
+        width: 90%;
+        padding: 0px;
+        padding-bottom: 10px;
+    }
+    .f-line1{
+        padding: 10px;
+    }
+    .chk input {
+        width: 11px;
+        margin-left: 10px;
+    }
+    .check_box {
+        width: 100%;
+    }
+    .budget-container {
+        width: 90%;
+        padding: 20px 0;
+    }
+    .budget{
+        flex-wrap: wrap;
+        gap: 10px 0px;
+        margin-left: 3%;
+    }
+    .budget label {
+        width: 94%;
+    }
+    .cn-container {
+        width: 90%;
+        padding: 0px;
+        padding-bottom: 10px;
+    }
+    .cn textarea {
+        width: 90%;
+        padding: 10px 0px;
+        margin-left: 4%;
+    }
+    .recform{
+        margin-left: 20px;
+    }
+    .recform input {
+        width: 40%;
+    }
+
+    .readapp {
+        width: 90%;
+        padding: 0px;
+        padding-bottom: 20px;
+    }
+    .ra-h {
+        padding: 10px;
+        font-size: 14px;
+    }
+    .ra-cont{
+        flex-direction: column;
+        gap: 30px;
+    }
+    .ra-file-input input {
+        width: 80%
+    }
+    .ra-file-input{
+        margin-left: 10px;
+    }
+    .ra-date{
+        margin-left: 10px;
+    }
+    .note{
+        margin-left: 10px;
+    }
+    .budget-container ul li {
+        font-size: 13px;
+        padding: 10px 0px;
+        padding-right: 30px;
+    }
+}
